@@ -1,10 +1,10 @@
-# kuso-wifi-button
-Wifiが繋がらないときに押して気ストレスを発散するためのボタン。バイナリのダウンロードは[こちら](https://github.com/uehara1414/kuso-wifi-button/releases/tag/v1-beta)から
+# go-programming
+Wifiが繋がらないときに押して気ストレスを発散するためのボタン。バイナリのダウンロードは[こちら](https://github.com/uehara1414/go-programming/releases/tag/v1-beta)から
 ## 概要
 某大学のWifiがクソであることから生まれた、ストレスを目的としたボタンアプリです。  
 現在の接続状況をWifiのssidとコメントとともに [Kuso Wifi Hub](https://kuso-wifi.ga) へ送信します。
 
-![kuso-wifi-button](https://github.com/uehara1414/kuso-wifi-button/blob/master/demo/kuso-wifi-button.gif?raw=true)
+![go-programming](https://github.com/uehara1414/go-programming/blob/master/demo/go-programming.gif?raw=true)
 
 ## 開発
 
@@ -19,8 +19,8 @@ npm install -g electron-prebuilt
 
 #### Install
 ```
-git clone git@github.com:uehara1414/kuso-wifi-button.git
-cd kuso-wifi-button
+git clone git@github.com:uehara1414/go-programming.git
+cd go-programming
 npm install
 ```
 
@@ -39,19 +39,19 @@ npm install -g electron-packager
 ### ビルド
 ```
 # Windows
-electron-packager . kuso-wifi-button --platform=win32 --electron-version=1.4.5 --icon=./poowifi.ico
+electron-packager . go-programming --platform=win32 --electron-version=1.4.5 --icon=./poowifi.ico
 # OSX
-electron-packager . kuso-wifi-button --platform=darwin --electron-version=1.4.5 --icon=./poowifi.icns
+electron-packager . go-programming --platform=darwin --electron-version=1.4.5 --icon=./poowifi.icns
 # Linux
-electron-packager . kuso-wifi-button --platform=linux --electron-version=1.4.5 --icon=./poowifi.png
+electron-packager . go-programming --platform=linux --electron-version=1.4.5 --icon=./poowifi.png
 ```
 
 ## プルリクエスト
 こんなクソアプリですし、クソリプ送るような感覚でどしどし送ってください（マージするとは言っていない）。
 
 ## 質問
-[issues](https://github.com/uehara1414/kuso-wifi-button/issues)にどうぞ。
+[issues](https://github.com/uehara1414/go-programming/issues)にどうぞ。
 
 
 ## ライセンス
-[MIT](https://github.com/uehara1414/kuso-wifi-button/blob/master/LICENSE)
+[MIT](https://github.com/uehara1414/go-programming/blob/master/LICENSE)
