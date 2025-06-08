@@ -1,4 +1,4 @@
-# go-programming
+# drivemp
 Wifiが繋がらないときに押して気ストレスを発散するためのボタン。バイナリのダウンロードは[こちら](https://github.com/uehara1414/go-programming/releases/tag/v1-beta)から
 ## 概要
 某大学のWifiがクソであることから生まれた、ストレスを目的としたボタンアプリです。  
